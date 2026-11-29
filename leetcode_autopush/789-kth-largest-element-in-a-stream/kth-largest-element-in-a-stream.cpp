@@ -11,7 +11,7 @@ public:
     
     int add(int val) {
         pq.push(val);
-        if(pq.size()>K){
+        if(pq.size()>static_cast<size_t>(K)){
             pq.pop();
         }
 
